@@ -3,6 +3,10 @@ import NavLinks from '@/app/ui/dashboard/nav-links';
 import AcmeLogo from '@/app/ui/acme-logo';
 import { PowerIcon } from '@heroicons/react/24/outline';
 
+// This is the Side navigation panel component.
+// It is used to display the navigation links and the logo.
+// It is also used to display the sign out button.
+// It is also used to display the user profile information, user menu, user settings, user notifications, user messages, and user alert.
 export default function SideNav() {
   return (
     <div className="flex h-full flex-col px-3 py-4 md:px-2">
